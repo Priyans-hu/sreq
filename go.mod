@@ -1,6 +1,6 @@
 module github.com/Priyans-hu/sreq
 
-go 1.25.5
+go 1.25.7
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.41.1
@@ -9,7 +9,7 @@ require (
 	github.com/charmbracelet/bubbles v0.21.0
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/hashicorp/consul/api v1.33.2
+	github.com/hashicorp/consul/api v1.33.4
 	github.com/spf13/cobra v1.10.2
 	gopkg.in/yaml.v3 v3.0.1
 )
